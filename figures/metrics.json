@@ -1,0 +1,7922 @@
+[
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9855450286542358,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9841377743359433,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.16998150838093412,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1404747292918397,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7765879656822616,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7850645195336665,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05131801831223745,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0512900282626286,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8705242713834876,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8741925393512555,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.14290402353419462,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05135781545874599,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7003056707259332,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.09974888358255898,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05032992297058776,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05123465629967558,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9526566880575885,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9484466923439273,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.17563642513868138,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.13924233829964025,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7520638402515398,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7533629928639753,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05067685796829728,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05129603897159153,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 0,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.82095703701468
+  },
+  {
+    "trial": 0,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7090128903397122
+  },
+  {
+    "trial": 0,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.791230631528423
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9745683153455482,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9767529791005416,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.18490762489581652,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.17992600890230764,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8043689049530516,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7991467289306587,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06365304708529206,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06365218131223004,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8076494381964767,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.21909393719655146,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13862459819766254,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.04271628598552732,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7062561805517773,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6874850465479888,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06377583929038727,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.028462445049143976,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.929675885846295,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9274698052971514,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.16868840381296446,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.18945809779207434,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7741085819199955,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.783553240166381,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06378628614253085,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06380913409030811,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 1,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8333884582301823
+  },
+  {
+    "trial": 1,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7205101681204369
+  },
+  {
+    "trial": 1,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7939668550067948
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9834746580838691,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9834361609004492,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.12960763007067055,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.12394447963159344,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8220760239908848,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8256337386272689,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06603325580669295,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06600578968091622,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8649162407329718,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.853338596903267,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.1368800313209042,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.09095910949746239,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7151759814720953,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6814619441598069,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06583424160830703,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06528828557228271,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9487449530109651,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9514846052653776,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13950445312783094,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1259776969783261,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7898164662196636,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7946250916608828,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06585584943040257,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06599194372922662,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 2,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8470038352258519
+  },
+  {
+    "trial": 2,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7305409027052778
+  },
+  {
+    "trial": 2,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8120071694493259
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9911223328551125,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9917625814511457,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08889486050368778,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.085030296645061,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7354093465933906,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7385604468645408,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.034386458249500915,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.03438671847066255,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9196719488155958,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.32221318886372785,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08557600773724279,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0916419369716383,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6822919270676134,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.2823600569030226,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.03435532055224137,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.03432327500598364,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9750545515583842,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9694881948368719,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.09448834304595373,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08905572073572555,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7210735754585135,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7230323690114334,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.03437459706181123,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.03438322435038556,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 3,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7968810242629246
+  },
+  {
+    "trial": 3,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7250390635248348
+  },
+  {
+    "trial": 3,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7678612600915075
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9798371759580546,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9808513912890414,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13651021845728833,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1453698579981577,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7969782923712188,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7933109281226723,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04947729333094794,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0494969095446776,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8552801347193735,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8461840449166627,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.11549528195861018,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.12449694576485147,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6945038558272578,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.19008933825348157,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04938963664567833,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04912086172439535,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9352748124542934,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9359839322312369,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.1390208523039553,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.11412759673275584,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7731771511204824,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7595832169727296,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04938361274826214,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04944213022645785,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 4,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8296030381664252
+  },
+  {
+    "trial": 4,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7180373458144944
+  },
+  {
+    "trial": 4,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7918517121556615
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9822865149721731,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9820646447502556,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03792568716948142,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.06271641359595657,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8110658379903182,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8120331166650009,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06666659358037436,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06661516562856112,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8545873403723581,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.19229338364836965,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03143006295742093,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.025117946804588197,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7180285307370964,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6438543272366017,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06626945617344612,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0664717090558189,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9466994727845165,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9516474696576738,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04054525462649948,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.035392813810591756,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7702074046879298,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7602907011358251,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06651671239471293,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06649333801060536,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 5,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8400722294965053
+  },
+  {
+    "trial": 5,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.711894926533956
+  },
+  {
+    "trial": 5,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.795667248242887
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9742701533029782,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9740884012690767,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.10876084820742513,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.07841000413298732,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8449302335352716,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8404980359236356,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.07198143425392324,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07200767021055429,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8282608733143392,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8132930077276337,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06975690326922848,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.03414542917707887,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.743522223864733,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7444390422301299,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.07180452695012808,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07167428484818869,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9263866747828835,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9265173821772262,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07995168510461513,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.06821104002092643,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8008132040729821,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8208311738687288,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.07197452812813299,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07186380563744688,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 6,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8552802035732644
+  },
+  {
+    "trial": 6,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7297591578171365
+  },
+  {
+    "trial": 6,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8203894461575764
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9604095649672715,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9592944532968548,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07371756533322557,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0676960509039223,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8684073445830927,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.870082206846562,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05117915334140093,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05117637416295611,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7647354699893868,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7472528524713893,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.057558627846913964,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.056340385619720074,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6779988537807629,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7244760368463745,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.050757372962814115,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05083449077528073,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8999150859986338,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.21431830464350993,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05156985412469922,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.048207718460915,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8096700467091676,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8180812365843501,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.050752694591005426,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05094895113807813,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 7,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8772270866692703
+  },
+  {
+    "trial": 7,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6930387106375975
+  },
+  {
+    "trial": 7,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8286524586398875
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9455841055516527,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9553373841308487,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04972674398214315,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.018991627503771733,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.872248766890813,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8575882923388087,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06440658817861808,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0631338438427424,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7485051126468332,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7173617422334936,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.02209336034340828,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.022700216501388364,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6718736723269187,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6792453415869949,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0642356691131732,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06419189368465007,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8688156999490295,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8617711171563334,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05429546001090518,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.03826854660074315,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8068017946555098,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7876453039889444,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06371589739252717,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06398509850220324,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 8,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8707807198929632
+  },
+  {
+    "trial": 8,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6741906359640573
+  },
+  {
+    "trial": 8,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.808176897986142
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9858368115459238,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9842294349728798,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.0013542445800311881,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.004362666123154516,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7178482329303446,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7181794837170241,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05472479834714815,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.054739944330798665,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8843284794073867,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8846924617564,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": -0.013828570034563732,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": -0.027037522693720964,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6422379338681073,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.15967815846542088,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.054593649735842964,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05448947286968186,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9554251447838096,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.23700583636587264,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.0011287662181319533,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0025814234119744843,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6928200802210343,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7023525921473661,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05470595558098364,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.054685126248181296,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 9,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7839570026899076
+  },
+  {
+    "trial": 9,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6773460975295758
+  },
+  {
+    "trial": 9,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7425632573484955
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9659919541704807,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9687628875481286,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04835092195994647,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05382135927926576,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.726172129184018,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7357115605188942,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05371116261805356,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.053718715960558674,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8007337039166061,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.2458775255230629,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.036723365633753925,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.01824155712929429,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6017684524926705,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.5887976519768974,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05357383456967041,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.053504580060989335,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9108185836685351,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9109799712094151,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.02751452123698656,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05081223619468969,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.679143641285864,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7008883682768108,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05369928781028299,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.053655537750340196,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 10,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7933488670455074
+  },
+  {
+    "trial": 10,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6752732234326824
+  },
+  {
+    "trial": 10,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7404667759573874
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9524694231331046,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9536953953023833,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06289614871851407,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.03813304396032603,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8616111616488058,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8573684610442799,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.08870865088377969,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.08960623851811081,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7058799430304752,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7264520765339271,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03940515198875688,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.02884671336973738,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6784013659056577,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.5439077641818515,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.08743108723462642,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.08911001862848114,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8678183720848573,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.1386658573537083,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04337419483419662,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.013359279530797175,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7871970989284012,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8028491325470217,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0893843891125587,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.08918143382145974,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 11,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8694824475530231
+  },
+  {
+    "trial": 11,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6645793620328817
+  },
+  {
+    "trial": 11,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8078306813432368
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9717529274616177,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9713016010533988,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.02968740121835045,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.040123519266364864,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.92348743259173,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.9301726697422064,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.10824199274416577,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10824279733729839,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7909980862937156,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.08618024875203174,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": -0.025216465409560428,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": -0.000365314591203314,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7136352469949298,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7481179264856559,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.1064122916244763,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10570594389468602,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9221361645346717,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9146430765620459,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": -0.0036787875912799427,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": -0.00010178706823023298,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8530733057795066,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8800309543607104,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.10806048756487475,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10790460292551388,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 12,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.904610390160728
+  },
+  {
+    "trial": 12,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7518000077728155
+  },
+  {
+    "trial": 12,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8566601110384552
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9747918282340846,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9767083033004478,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.0011948619395676895,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0027330985377568232,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8621214233528207,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8696636610188178,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09514970982703476,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0951782184969844,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8049064074015629,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8239501844646578,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": -0.007040393770434166,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": -0.010615241214407595,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7357481251102145,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6954661833208416,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09377411048231218,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09322223420749842,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.921977481906468,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9246716947779204,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": -0.007566322191217055,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": -0.007385410033350965,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8379359323153617,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.03648290638727521,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09483846722849001,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09469907699729124,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 13,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8686601561906234
+  },
+  {
+    "trial": 13,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7362625871705701
+  },
+  {
+    "trial": 13,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8215182259505327
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9750188354884661,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9780994836850468,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.1029858963432326,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1234352531544407,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7408918953255528,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7390011369213317,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.058141025990931065,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05807803386512429,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8454281717827347,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8350803196294455,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08476665877973785,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08789750816972512,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6328445982976063,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6505917955222578,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05789365976402133,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05771464408963962,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9338958747526456,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9348099499275657,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.11088027590030472,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.14038831056655374,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.718032608566012,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7151174895925658,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.058022427775340044,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.058075516548520265,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 14,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7982343066591903
+  },
+  {
+    "trial": 14,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6960973771310298
+  },
+  {
+    "trial": 14,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7653853278450887
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9827625012017798,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9831547276349564,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.12829516826213627,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.12062869513403365,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.769388468307616,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7727756327342441,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04187717243822099,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04196727444723576,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.865752245799016,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8766841043170329,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.09655136583605502,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.022058607506662754,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6951971299810749,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.686574195994107,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04179533196234297,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.041651503753050094,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9487713827272833,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9517416950319468,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.1212588564577521,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.09891985663198828,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.759373817258963,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7573658824580836,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04185478712362082,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04178766326743516,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 15,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8227936098776673
+  },
+  {
+    "trial": 15,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.70203733145678
+  },
+  {
+    "trial": 15,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7759199254181551
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9695045421881477,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9681691544157609,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07798462956450715,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08240638249638786,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7762451036271674,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7767855431964683,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.036644776286958586,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.036640185126795496,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8451371308590656,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.26414053642672397,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05418057722267894,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.06001556713391667,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6789129242249947,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6861218349636471,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.03648617457785736,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.036542077339756854,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9256954679688387,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9212741817028914,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07152325268623849,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.060428871882899866,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.741811204658231,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7288324443713722,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.03663240598775429,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.01853614641484532,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 16,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8178897970616376
+  },
+  {
+    "trial": 16,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7000031358197406
+  },
+  {
+    "trial": 16,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7684462664210642
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9448414193984673,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9509077707410245,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08307501717475167,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.069128520807858,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8448232744692894,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8378978315829659,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.054197325095745624,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05438668639430607,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.730995762689147,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7516908309527194,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06281407142118653,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.016641581764383635,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.5925173341224363,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6823157244029163,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05428723163801197,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04805648243585025,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8796478302874903,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8769908724921788,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06326226360683382,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.059271671622284486,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7509835514825177,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8070713895976334,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0538818025004377,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05298656194703879,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 17,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8512939481448655
+  },
+  {
+    "trial": 17,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7100485942359378
+  },
+  {
+    "trial": 17,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8081533675453286
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9760181022059429,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.97383266088182,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08832895162293078,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.06826448762345698,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.9224305452753184,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.9263722424727058,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.10941677696041989,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10941576936778022,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7968386431791583,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8005051723469627,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.020184069484066456,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05923018656928118,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8020476234176566,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8128625144103749,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.10883853985396365,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10873024007545479,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.932127768926148,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9199741686755636,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08030563633558291,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.01489056624671988,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8945217146747053,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8941274646229936,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.10933272799307892,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.10923125988709374,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 18,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.9088643610289345
+  },
+  {
+    "trial": 18,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7679748474714452
+  },
+  {
+    "trial": 18,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8620395849340713
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9844386158604606,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9852601336656356,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.14516944329314777,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.16059568326207735,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7933037483921461,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7934355304455806,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06276628091158923,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06276560819523347,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8827916837263656,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8646226639962475,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.1400023653541257,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1311674361719638,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7244537834452957,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7125605606379584,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06258559028392986,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06248233071409011,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9562080674160647,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9577651367358326,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13843364223068244,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.14405807226797557,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7757969136823519,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7655630966732109,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06264187489710549,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0627472432154317,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 19,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8301574663282144
+  },
+  {
+    "trial": 19,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7253994673880799
+  },
+  {
+    "trial": 19,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7968966912516127
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9847966581566532,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9847229600177807,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13691043119989926,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.15650922961446304,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7995056424545086,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7968813420783403,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04612625297597894,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04615457204096941,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8651341481578698,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.22052770242770253,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.13689456574064124,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.1407240436411078,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7344326006811257,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7078873029910695,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0459782248362892,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.017826836749229615,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9516908289863746,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9505680473351732,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.14581021314328957,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.14824690338599789,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7845632227607302,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7835847297724665,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.04577612054659094,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.04568080280148239,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 20,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.829230937292076
+  },
+  {
+    "trial": 20,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7204797175094686
+  },
+  {
+    "trial": 20,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8004227722273306
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9578688467627803,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9584984012391413,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03645479509419475,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.041161743434520906,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.829911618072674,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8300590749585501,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05631091637874539,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05640950505699957,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7564273574718107,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7400953715932355,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03467587483054596,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.009253017015755698,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6331332143177807,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.14693514124141654,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.055477613593050895,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.05543892706318918,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8853652630448688,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8863444940896487,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03344569308618616,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.037142769877930165,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7523670651835891,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.14502138279557367,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.053263416462423156,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.056377060611581736,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 21,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8462882587960924
+  },
+  {
+    "trial": 21,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7101834741117896
+  },
+  {
+    "trial": 21,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7983076844410759
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9714356719885195,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9710297121080778,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08428935648083058,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.11552351630225441,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8657403896723312,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8625508434300588,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0635214516546875,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0635207303496873,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8072578669462509,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.2321316837365719,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.0783082474995434,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.017637038647717602,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7084726958876122,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7179107098517538,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06343552564215574,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0632959069226884,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.920663340665262,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9173590060639142,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.0790573137923415,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.029414030859773028,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8184383668541733,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8215861143658479,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06347728629340164,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06345630704748825,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 22,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.870309270541426
+  },
+  {
+    "trial": 22,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7290059516732781
+  },
+  {
+    "trial": 22,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8312933351073154
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9497289954897348,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9448321851741959,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07941924213395843,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08266298188016476,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7931709319788182,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8084819530529966,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05145305666500255,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.051322665837656586,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7415246281223442,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7343751642134301,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03672420072753211,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.011185157811083809,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6417790761256108,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6401353501834848,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.049980837779075186,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.050870181341961265,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8653219809046291,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8748974490431664,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07261649123384933,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.07955345945754937,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7637104376509611,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7107432629930257,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.05142207020343057,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.051423909934875965,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 23,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8335803969380663
+  },
+  {
+    "trial": 23,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7152885794226432
+  },
+  {
+    "trial": 23,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7704627750296739
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9687257032035703,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9718678245836441,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.10213004982934462,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0775442796145349,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8859583095042569,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8901692691136914,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09858640456455275,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09857926322553799,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7935597424951053,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7866678228783536,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.09566563866683682,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05962692780140488,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7299935866516403,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7215926738192011,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09802364932982074,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09749492817987564,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9166641537793594,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9102007457007224,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06339572422523558,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.031560442539430855,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8568318413038695,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8493471051508469,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09846364309436975,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.0974693586834966,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 24,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8874739731423226
+  },
+  {
+    "trial": 24,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7478731624604381
+  },
+  {
+    "trial": 24,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.831931386404711
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9869629957747398,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9895280570581216,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.02718236519660042,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.04115021758439834,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7130303416260809,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7149431182185748,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0394165833984594,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.039418069881726414,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.898751464797152,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.2922999867573437,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04409338424162947,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.028444396075386118,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.636051241928816,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6628269020689774,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.039381936791235216,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.03932571511682764,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9638274175531909,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9648159069073002,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.03388345213597109,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.03901413189520833,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6982223690583693,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7102319505531781,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.03937665612241645,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.03937348102397714,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 25,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7813683257520373
+  },
+  {
+    "trial": 25,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6854365716898274
+  },
+  {
+    "trial": 25,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7521640110207238
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9607349944985983,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.960755512101773,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05614779921560254,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.0717646138111942,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8463927948730481,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8507105850208432,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06146566436037165,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06146207502483365,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7813714345639782,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7513646640512103,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05986887177970992,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.06487628129611574,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6843019021362393,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6743672831108569,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.061112662175526945,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.035716513593737106,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8885659570008944,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8762468804554262,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06040388316407625,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.017540106870237604,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7821474857030357,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7660661752759665,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.061360282620765816,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.061384751188600775,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 26,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8537823639092731
+  },
+  {
+    "trial": 26,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.690537933023614
+  },
+  {
+    "trial": 26,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7786994929544448
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9634407806427915,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.96175441792656,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.09893840078559873,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08454315342979506,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8689276409196172,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8632071335127085,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09072715613290823,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09088420248893946,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.759872695042173,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8064342009792019,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.07162920444787016,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.08698149216637518,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7149819900219243,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.13186888076155262,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.08994106500060625,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.08991830000490095,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9084152166487178,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9052148402962129,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.08903620527603578,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.10355258280176752,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.8279691964346573,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.8263927120426073,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.09059954485523183,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.09081516464021946,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 27,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.879641164710956
+  },
+  {
+    "trial": 27,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7476544276304352
+  },
+  {
+    "trial": 27,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8229935857180322
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9457507795663351,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9561589481238721,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.05080806882240632,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05643423813992393,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7495022553956713,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7586301001583775,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06460868657862998,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06441010345809195,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.7782604227217762,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.7971105397819165,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.04607653015169663,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.049586735949280814,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6315255823943652,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6197244613295012,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06403705173072588,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.043932575076284314,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8933343279441894,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.8963150536133708,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.06102684267987067,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.05777124370055043,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7027754848223995,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.10172984548682037,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.06451469785208966,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.06436802444084602,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 28,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.811152664147858
+  },
+  {
+    "trial": 28,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.6624040870080954
+  },
+  {
+    "trial": 28,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7550618459303813
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9822200780962824,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9826782260824717,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.16628682138584894,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.14502638585885047,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7508426232828952,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7592290140948039,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.0782920181696818,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07829339176020406,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 5.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.8595785053493423,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.1934661072707427,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.14568061923533202,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.13124798691845785,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.6270932816235786,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.6505315399720261,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.07801043180755006,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07663700626473195,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 30.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": false,
+    "fidelity": 0.9438947106283146,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 0,
+    "jamming": true,
+    "fidelity": 0.9488598251827927,
+    "bandwidth_ratio": 1.0,
+    "total_bits": 32768,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": false,
+    "fidelity": 0.16997820797627877,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 1,
+    "jamming": true,
+    "fidelity": 0.16360523700752289,
+    "bandwidth_ratio": 0.5,
+    "total_bits": 16384,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": false,
+    "fidelity": 0.7304518560814269,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 2,
+    "jamming": true,
+    "fidelity": 0.7342042313765091,
+    "bandwidth_ratio": 0.125,
+    "total_bits": 4096,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": false,
+    "fidelity": 0.07820289207980974,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": 3,
+    "jamming": true,
+    "fidelity": 0.07830750220977187,
+    "bandwidth_ratio": 0.016,
+    "total_bits": 512,
+    "latency_ms": 15.0
+  },
+  {
+    "trial": 29,
+    "channel": "terrestrial",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.8073294328673507
+  },
+  {
+    "trial": 29,
+    "channel": "leo_sat",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7108588385842913
+  },
+  {
+    "trial": 29,
+    "channel": "hybrid",
+    "level": -1,
+    "jamming": false,
+    "selected_level": 2,
+    "adaptive_score": 0.7705585674010798
+  }
+]

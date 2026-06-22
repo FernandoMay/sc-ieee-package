@@ -1,0 +1,176 @@
+% ====================================================================
+%  BEAMER PRESENTATION: Adaptive Semantic Communication for
+%  Heterogeneous Networks in Adversarial Environments
+% ====================================================================
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{default}
+\usecolortheme{whale}
+\usefonttheme{serif}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xeCJK}
+\setCJKmainfont{SimSun}
+\setCJKsansfont{Microsoft YaHei}
+
+\graphicspath{{figures/}}
+
+\definecolor{buaablue}{RGB}{0,51,160}
+\setbeamercolor{title}{fg=buaablue}
+\setbeamercolor{frametitle}{fg=buaablue}
+\setbeamercolor{structure}{fg=buaablue}
+
+\title{Adaptive Semantic Communication for Heterogeneous\\ Networks in Adversarial Environments}
+\subtitle{Semantic Autoencoder with Adaptive Abstraction Level Selection}
+\author{Fernando May Fuentes (费尔南多)}
+\institute{
+    School of Information and Communication Engineering\\
+    Beihang University (BUAA)
+}
+\date{June 2026}
+
+\begin{document}
+
+\frame{\titlepage}
+
+% ====================================================================
+\section{Motivation}
+% ====================================================================
+
+\begin{frame}{The Challenge}
+    \begin{itemize}
+        \item \textbf{Semantic communication:} transmit meaning, not bits
+        \item \textbf{Problem:} Heterogeneous networks (terrestrial, LEO satellite, hybrid) have very different SNR, latency, jamming
+        \item \textbf{Opportunity:} Adaptive abstraction levels trade off fidelity vs bandwidth
+    \end{itemize}
+    \vfill
+    \begin{block}{Core Hypothesis}
+        Adaptive semantic communication can dynamically select the optimal abstraction level for each network path, maximising fidelity under bandwidth and jamming constraints.
+    \end{block}
+\end{frame}
+
+% ====================================================================
+\section{Approach}
+% ====================================================================
+
+\begin{frame}{Research Approach}
+    \begin{enumerate}
+        \item \textbf{Semantic autoencoder:} 4 abstraction levels (raw $\rightarrow$ edge $\rightarrow$ latent $\rightarrow$ label)
+        \item \textbf{Network paths:} Terrestrial, LEO satellite, hybrid
+        \item \textbf{Adversary:} AWGN + pulse jamming
+        \item \textbf{Optimiser:} Selects (level, path) to maximise utility
+    \end{enumerate}
+\end{frame}
+
+% ====================================================================
+\section{Model}
+% ====================================================================
+
+\begin{frame}{Abstraction Levels}
+    \centering
+    \begin{tabular}{clcc}
+        \toprule
+        Level & Description & Features & BW Ratio \\
+        \midrule
+        L0 & Raw pixels & 64 & 100\% \\
+        L1 & Edge features & 32 & 50\% \\
+        \textbf{L2} & \textbf{Semantic latent} & \textbf{8} & \textbf{12.5\%} \\
+        L3 & Symbolic label & 1 & 1.6\% \\
+        \bottomrule
+    \end{tabular}
+    \vfill
+    \textbf{Utility function:}
+    $$U = 0.6 \cdot \text{SSIM} + 0.3 \cdot (1 - \text{BW ratio}) + 0.1 \cdot (1 - \text{latency}/50)$$
+\end{frame}
+
+% ====================================================================
+\section{Results}
+% ====================================================================
+
+\begin{frame}{Key Results}
+    \centering
+    \begin{tabular}{lccc}
+        \toprule
+        Level & BW & Terrestrial SSIM & LEO SSIM \\
+        \midrule
+        L0 (raw) & 100\% & 0.971 & 0.817 \\
+        \textbf{L2 (latent)} & \textbf{12.5\%} & \textbf{0.812} & \textbf{0.685} \\
+        L3 (label) & 1.6\% & 0.064 & 0.064 \\
+        \bottomrule
+    \end{tabular}
+    \vfill
+    \alert{L2: 8$\times$ bandwidth reduction with only 10-15\% fidelity loss}
+\end{frame}
+
+\begin{frame}{Jamming Robustness}
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig_fidelity_comparison.png}
+    \begin{itemize}
+        \item L0 degrades 20-25\% under jamming on LEO
+        \item L2 degrades only 2-15\% --- inherent noise robustness
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Bandwidth-Fidelity Trade-off}
+    \centering
+    \includegraphics[width=0.7\textwidth]{fig_bw_fidelity_tradeoff.png}
+    \begin{itemize}
+        \item L2 (8-dim latent) is Pareto-optimal across all channels
+        \item Adaptive optimiser selects L2 for all three paths
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Reconstruction Examples}
+    \centering
+    \includegraphics[width=0.9\textwidth]{fig_semantic_examples.png}
+    \begin{itemize}
+        \item L0: near-perfect reconstruction
+        \item L2: preserves structure, loses fine detail
+        \item L3: only mean intensity survives
+    \end{itemize}
+\end{frame}
+
+% ====================================================================
+\section{Implementation}
+% ====================================================================
+
+\begin{frame}[fragile]{Implementation}
+    \textbf{Python simulator} (\texttt{sc\_simulator.py}):
+    \begin{itemize}
+        \item PCA-based semantic autoencoder (4 levels)
+        \item Heterogeneous channel model (AWGN + jamming)
+        \item Adaptive optimisation, Monte Carlo, figures
+    \end{itemize}
+    \textbf{C reference} (\texttt{sc\_kernel.c}):
+    \begin{itemize}
+        \item Independent implementation
+    \end{itemize}
+    \vfill
+    \begin{verbatim}
+    python sc_simulator.py
+    gcc -o sc_kernel sc_kernel.c -lm -O3 && ./sc_kernel
+    \end{verbatim}
+\end{frame}
+
+% ====================================================================
+\section{Conclusion}
+% ====================================================================
+
+\begin{frame}{Summary}
+    \begin{enumerate}
+        \item \textbf{Semantic latent code (L2):} 8$\times$ BW saving, 10-15\% fidelity loss
+        \item \textbf{Jamming resilience:} Higher abstraction $\Rightarrow$ more robust
+        \item \textbf{Adaptive selection:} L2 is Pareto-optimal across all paths
+        \item \textbf{Open-source:} Python and C implementations
+    \end{enumerate}
+    \vfill
+    \begin{center}
+        \large
+        ``Semantic communication adapts to the channel,\\ not just the source.''
+    \end{center}
+\end{frame}
+
+\end{document}

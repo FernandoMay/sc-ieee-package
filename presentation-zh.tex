@@ -1,0 +1,161 @@
+% ====================================================================
+%  BEAMER PRESENTATION (Chinese): Adaptive Semantic Communication
+%  for Heterogeneous Networks in Adversarial Environments
+% ====================================================================
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{default}
+\usecolortheme{whale}
+\usefonttheme{serif}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xeCJK}
+\setCJKmainfont{SimSun}
+\setCJKsansfont{Microsoft YaHei}
+
+\graphicspath{{figures/}}
+
+\definecolor{buaablue}{RGB}{0,51,160}
+\setbeamercolor{title}{fg=buaablue}
+\setbeamercolor{frametitle}{fg=buaablue}
+\setbeamercolor{structure}{fg=buaablue}
+
+\title{面向对抗环境中异构网络的自适应语义通信}
+\subtitle{自适应抽象层级选择的语义自编码器}
+\author{Fernando May Fuentes (费尔南多)}
+\institute{
+    北京航空航天大学 电子信息工程学院\\
+    Beihang University (BUAA)
+}
+\date{2026年6月}
+
+\begin{document}
+
+\frame{\titlepage}
+
+% ====================================================================
+\section{研究动机}
+% ====================================================================
+
+\begin{frame}{挑战}
+    \begin{itemize}
+        \item \textbf{语义通信:} 传输含义而非比特
+        \item \textbf{问题:} 异构网络（地面、LEO卫星、混合）SNR/延迟/干扰差异巨大
+        \item \textbf{机遇:} 自适应抽象层级可权衡保真度与带宽
+    \end{itemize}
+    \vfill
+    \begin{block}{核心假设}
+        自适应语义通信可为每条网络路径动态选择最优抽象层级，在带宽和干扰约束下最大化保真度。
+    \end{block}
+\end{frame}
+
+% ====================================================================
+\section{方法}
+% ====================================================================
+
+\begin{frame}{研究方法}
+    \begin{enumerate}
+        \item \textbf{语义自编码器:} 4个抽象层级（原始$\rightarrow$边缘$\rightarrow$潜在码$\rightarrow$标签）
+        \item \textbf{网络路径:} 地面、LEO卫星、混合
+        \item \textbf{对抗:} AWGN + 脉冲干扰
+        \item \textbf{优化器:} 选择（层级，路径）以最大化效用
+    \end{enumerate}
+\end{frame}
+
+% ====================================================================
+\section{模型}
+% ====================================================================
+
+\begin{frame}{抽象层级}
+    \centering
+    \begin{tabular}{clcc}
+        \toprule
+        层级 & 描述 & 特征数 & 带宽比 \\
+        \midrule
+        L0 & 原始像素 & 64 & 100\% \\
+        L1 & 边缘特征 & 32 & 50\% \\
+        \textbf{L2} & \textbf{语义潜在码} & \textbf{8} & \textbf{12.5\%} \\
+        L3 & 符号标签 & 1 & 1.6\% \\
+        \bottomrule
+    \end{tabular}
+    \vfill
+    \textbf{效用函数:} $U = 0.6 \cdot \text{SSIM} + 0.3 \cdot (1 - \text{带宽比}) + 0.1 \cdot (1 - \text{延迟}/50)$
+\end{frame}
+
+% ====================================================================
+\section{结果}
+% ====================================================================
+
+\begin{frame}{关键结果}
+    \centering
+    \begin{tabular}{lccc}
+        \toprule
+        层级 & 带宽 & 地面SSIM & LEO卫星SSIM \\
+        \midrule
+        L0（原始） & 100\% & 0.971 & 0.817 \\
+        \textbf{L2（潜在码）} & \textbf{12.5\%} & \textbf{0.812} & \textbf{0.685} \\
+        L3（标签） & 1.6\% & 0.064 & 0.064 \\
+        \bottomrule
+    \end{tabular}
+    \vfill
+    \alert{L2: 8$\times$带宽节省，仅损失10-15\%保真度}
+\end{frame}
+
+\begin{frame}{抗干扰鲁棒性}
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig_fidelity_comparison.png}
+    \begin{itemize}
+        \item L0在LEO上受干扰降级20-25\%
+        \item L2仅降级2-15\% --- 固有噪声鲁棒性
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{带宽-保真度权衡}
+    \centering
+    \includegraphics[width=0.7\textwidth]{fig_bw_fidelity_tradeoff.png}
+    \begin{itemize}
+        \item L2（8维潜在码）在所有信道上Pareto最优
+        \item 自适应优化器为三条路径均选择L2
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{实现}
+    \textbf{Python仿真} (\texttt{sc\_simulator.py}):
+    \begin{itemize}
+        \item 基于PCA的语义自编码器（4层级）
+        \item 异构信道模型（AWGN + 干扰）
+        \item 自适应优化、蒙特卡罗、图形生成
+    \end{itemize}
+    \textbf{C参考} (\texttt{sc\_kernel.c}):
+    \begin{itemize}
+        \item 独立实现
+    \end{itemize}
+    \vfill
+    \begin{verbatim}
+    python sc_simulator.py
+    gcc -o sc_kernel sc_kernel.c -lm -O3 && ./sc_kernel
+    \end{verbatim}
+\end{frame}
+
+% ====================================================================
+\section{结论}
+% ====================================================================
+
+\begin{frame}{总结}
+    \begin{enumerate}
+        \item \textbf{语义潜在码（L2）：} 8倍带宽节省，10-15\%保真度损失
+        \item \textbf{抗干扰能力：} 高抽象层级$\Rightarrow$更鲁棒
+        \item \textbf{自适应选择：} L2在所有路径上Pareto最优
+        \item \textbf{开源：} Python和C实现
+    \end{enumerate}
+    \vfill
+    \begin{center}
+        \large
+        ``语义通信适应信道，而不仅仅是信源。''
+    \end{center}
+\end{frame}
+
+\end{document}
